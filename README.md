@@ -29,7 +29,7 @@ Cannot be used for steel as the spindle is not strong enough T_T
 ![pcb2](Images/mains-pcb-3d.png)
 
 #Wiring Diagram
-![Wiring](mains-pcb-3d.png)
+![Wiring](wiring-diagram.png)
 
 #Box 
 ![box](Tha_Box.png)
