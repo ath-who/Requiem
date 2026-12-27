@@ -1,11 +1,11 @@
 # Requiem
 
-##Overview
+## Overview
 
 
 Its a cnc machine , ;-; 
 
-##Why
+## Why
 
 
 There is no one particular why but if i had to say :
@@ -15,7 +15,7 @@ knowing myself for loosing cables and falling due to them :D , i started to look
 
 OH and the actual answer to this main question is , making my own makerspace by myself, i mean its so cool like im tony no i mean victor uhhh no tony UHHHH LIKE Robert Downey Jr.
 
-##Technical Specifications
+## Technical Specifications
 
 
 **Working Area**: X 300x200x50 mm (smol but enough trust bro trust)
@@ -24,22 +24,22 @@ OH and the actual answer to this main question is , making my own makerspace by 
 **Controller:** ESP32 devkit + FluidNC (GRBL-based) on a custom KiCad carrier board with 74HCT245 3.3 -> 5 V level shifter, Wi-Fi WebUI + USB-C
 **Mains / e-stop:** custom 100×62 mm mains board
 
-##Limitation
+## Limitation
 
 Cannot be used for steel as the spindle is not strong enough T_T
 
-##3d Render
+## 3d Render
 
 ![render](Images/cad_main.png)
 
-##PCBs
+## PCBs
 
 ![pcb1](Images/kicad-pcb-silkscreen-3d.png)  
 ![pcb2](Images/mains-pcb-3d.png)
 
-##Wiring Diagram
+## Wiring Diagram
 
 ![Wiring](wiring-diagram.png)
 
-##Box 
+## Box 
 ![box](Tha_Box.png)
