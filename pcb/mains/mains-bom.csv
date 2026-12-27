@@ -1,0 +1,8 @@
+"Refs","Value","Footprint","Qty"
+"F1","T6.3A 250V","Fuse:Fuseholder_Cylinder-5x20mm_Bulgin_FX0457_Horizontal_Closed","1"
+"J1","IEC_IN","TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-3-3-5.08_1x03_P5.08mm_Horizontal","1"
+"J2","ROCKER","TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-3-4-5.08_1x04_P5.08mm_Horizontal","1"
+"J3","ESTOP_NC","TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-3-2-5.08_1x02_P5.08mm_Horizontal","1"
+"J4","PSU_AC","TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-3-2-5.08_1x02_P5.08mm_Horizontal","1"
+"J5","SPINDLE_AC","TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-3-2-5.08_1x02_P5.08mm_Horizontal","1"
+"J6","PE_BUS","TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-3-4-5.08_1x04_P5.08mm_Horizontal","1"
