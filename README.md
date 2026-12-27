@@ -18,11 +18,11 @@ OH and the actual answer to this main question is , making my own makerspace by 
 ## Technical Specifications
 
 
-**Working Area**: X 300x200x50 mm (smol but enough trust bro trust)
-**Spindle**: 500W air cooled spindle
-**Motors & drivers:** 3× NEMA17 48 mm with 3× TB6600 drivers (1.2 A, 1/16 microstep)
-**Controller:** ESP32 devkit + FluidNC (GRBL-based) on a custom KiCad carrier board with 74HCT245 3.3 -> 5 V level shifter, Wi-Fi WebUI + USB-C
-**Mains / e-stop:** custom 100×62 mm mains board
+1) **Working Area**: X 300x200x50 mm (smol but enough trust bro trust)
+2) **Spindle**: 500W air cooled spindle
+3) **Motors & drivers:** 3× NEMA17 48 mm with 3× TB6600 drivers (1.2 A, 1/16 microstep)
+4) **Controller:** ESP32 devkit + FluidNC (GRBL-based) on a custom KiCad carrier board with 74HCT245 3.3 -> 5 V level shifter, Wi-Fi WebUI + USB-C
+5) **Mains / e-stop:** custom 100×62 mm mains board
 
 ## Limitation
 
