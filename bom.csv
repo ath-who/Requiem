@@ -1,0 +1,55 @@
+Part,Qty,purpose,Price USD (all for one piece),distributor,Link
+"2040 V-slot extrusion (silver, 3.8 m total)",3.8,frame,9.78,3dprintronics,https://3dprintronics.company.site/products/v-slot-aluminium-extrusion-2040-silver
+"Drop-in T-nut, 20-series",100,frame hardware,0.20,3dprintronics,https://3dprintronics.company.site/products/drop-in-t-nut-for-20-series-aluminium-extrusions
+MGN12H linear rail 500 mm,1,X rail,24.23,robu.in,https://robu.in/product/mgn12h-linear-guide-rail-0-5m-2/
+MGN12 + MGN12H linear rail 400 mm,2,Y rails,14.47,robokits.co.in,https://robokits.co.in/mechanical-parts/cnc-router-xyz-axis-part/astro-lm-guide-rail-block/lm-guideways-miniature-linear-guide-linear-slider-400mm-mgn12-mgn12h
+MGN12H linear rail 250 mm,1,Z rail,20.00,rees52.com,https://rees52.com/products/mgn12h-linear-guide-rail-250mm-ir14
+T8 4-start lead screw 500 mm + copper nut,1,X lead screw,3.27,zbotic.in,https://zbotic.in/product/500mm-trapezoidal-4-start-lead-screw-8mm-thread-2mm-pitch-lead-screw-with-copper-nut/
+T8 anti-backlash spring-loaded nut,2,X/Y lead nuts,1.27,zbotic.in,https://zbotic.in/product/t8-anti-backlash-spring-loaded-nut/
+608ZZ bearing 4-pack,1,lead screw supports,0.89,zbotic.in,https://zbotic.in/product/radial-ball-bearing-608zz-for-3d-printer-robot-4pcs/
+5 mm to 8 mm flexible coupling,3,motor couplers,0.86,robocraze.com,https://robocraze.com/products/5mm-to-8mm-flexible-coupling
+T8 4-start lead screw 600 mm + copper nut,1,Y lead screw,10.50,electronicscomp.com,https://www.electronicscomp.com/robotics-parts-accesories/3d-printer-accessories/lead-screw-and-nut/600mm-trapezoidal-4-start-lead-screw-8mm-thread-2mm-pitch-lead-screw-with-copper-nut
+300 mm TR8x2 lead screw + anti-backlash nut,1,Z lead screw,5.42,inventosales.com,https://inventosales.com/1Pcs-300mm-%280.3mtr%29-Trapezoidal-lead-screw-T8-8mm-pitch-2mm-lead-8-TR8-Anti-backlash-spring-loaded-brass-nut-for-3D-Printer-CNC-Robotics
+8 mm shaft lock collar,3,lead screw collars,0.55,imakerstore.com,https://imakerstore.com/shaft-lock-collar
+Pro-Range NEMA17 48 mm stepper motor,3,axis motors,11.25,robu.in,https://robu.in/product/nema17-pr42hs48-1204a-20f-5-6kg-cm-stepper-motor-d-type-shaft/
+TB6600 microstep driver,3,stepper drivers,8.03,robu.in,https://robu.in/product/tb6600-stepper-motor-driver-controller-4-5a-850v-ttl-16-micro-step-cnc-single-axis/
+Aluminium spacer tube OD 8 mm x 300 mm (cut 12 x 27 mm),2,motor standoffs,2.72,thinkrobotics.com,https://thinkrobotics.com/products/diy-aluminium-tubes
+M3 x 6 brass heat-set inserts (25 pcs),1,rail inserts,0.99,robu.in,https://robu.in/product/m3-x-6-mm-brass-heat-set-knurl-threaded-round-insert-nut-25-pcs/
+"eSun PETG filament 1.75 mm, 1 kg white",1,printed parts,12.81,zbotic.in,https://zbotic.in/product/esun-petg-1-75mm-3d-printing-filament-1kg-solid-white/
+ESP32 dev board 30-pin (ESP3230),1,controller brain,4.55,electrobot.co.in,https://store.electrobot.co.in/product/esp3230
+Mean Well LRS-350-36 PSU,1,36 V power,34.01,robu.in,https://robu.in/product/mean-well-lrs-350-36-36v-9-7a-349-2w-smps
+A5268 36->5 V buck converter,1,5 V rail,4.01,robu.in,https://robu.in/product/4-usb-port-a5268-step-down-voltage-regulator-4usb-buck-converter-power-transformer-supply-dc36v-24v-12v-9v-to-5v-3a-for-hub-phone-auto-car/
+500 W air-cooled CNC spindle kit,1,spindle + governor,95.46,roboticsdna.in,https://roboticsdna.in/product/air-cooled-spindle-cnc-500w-spindle-motor-52mm-clamps-power-supply-speed-governor-for-diy-cnc
+ER11 collet 3.17 mm,1,tool holder,2.07,roboticsdna.in,https://roboticsdna.in/product/cnc-er-11-collet-chuck-dia-3-17mm/
+KW12-3 micro limit switch,6,axis endstops,0.05,electrobot.co.in,https://store.electrobot.co.in/product/lmtsw
+ProMax 22 mm emergency stop switch,1,mains e-stop,4.34,probots.co.in,https://probots.co.in/promax-22mm-emergency-stop-switch-plastic-mushroom-head-no-nc-without-led.html
+40 pc MechX end mill / engraving bit kit,1,cutting bits,48.90,probots.co.in,https://probots.co.in/40pcs-mechx-end-mill-engraving-bits-kit-set-3-175mm-shank-cnc-router-bit.html
+"6 mm flat surfacing end mill + ER11 6 mm collet",1,wasteboard facing,7.58,moglix + accufixtools,https://www.moglix.com/dolphin-6mm-4-flute-flat-solid-carbide-end-mill-overall-length-50-mm/mp/msnm9xye4gqmkj
+80 mm 5 V fan (Compcon 8025),1,box cooling,2.16,indianhobbycenter.com,http://www.indianhobbycenter.com/products/compcon-8025-5v-dc-brushless-cooling-fan-80x80x25mm
+"Electronics enclosure (MS box 400x300x150) + earth hardware",1,psu/driver box,22.28,arjuntradingcompany.com + local,https://arjuntradingcompany.com/product/400x300x150
+Touch plate wire + alligator clip (crocodile lead pair),1,probe lead,0.52,robu.in,https://robu.in/product/testing-leads-pair-with-crocodile-clip-end-redblack-1meter
+"Carrier PCB fab (5 pcs, 120x85 mm)",5,ESP32 carrier pcb,1.80,jlcpcb,https://jlcpcb.com/
+"Carrier board parts (terminals, 74HCT245, fuse...)",1,carrier components,5.43,tme.eu + robu.in + probots.co.in,https://www.tme.com/in/en/details/sn74hct245n/buffers-transceivers-drivers/texas-instruments
+"E-stop mains box (box, IEC inlet, rocker, glands, cord)",1,e-stop/mains box,6.04,robu.in + hubtronics.in + probots.co.in + local,http://robu.in/product/f1-19511575mm-ip65-abs-pcb-plastic-junction-box
+"Mains board PCB fab (5 pcs, 100x62 mm)",5,mains distribution pcb,0.40,jlcpcb,https://jlcpcb.com/
+"Mains board parts (terminals, fuse holder, standoffs)",1,mains board parts,2.90,probots.co.in + robu.in,https://probots.co.in/3-pin-fixed-screw-terminal-block-connector-5-08mm.html
+"Fasteners lot (M3 kit + M3/M5 SHCS, nyloc, washers)",1,bolts & nuts,8.25,robu.in + local / hardware,https://robu.in/product/100pcs-m3-12-9-grade-alloy-steel-hex-bolt-socket-head-cap-screws-kit
+"Wiring lot (GX16, GX12, heat-shrink, shielded cables, terminals)",1,cables & connectors,20.91,flyrobo.in + roboticsdna.in + robu.in + local,https://www.flyrobo.in/gx16-4-pin-circular-aviation-socket-plug-male-and-female-panel-connector
+MDF wasteboard 400x300x15 + M6 inserts + hold-downs,1,bed + clamps,10.33,thinkrobotics.com + local,https://thinkrobotics.com/products/brass-heat-set-inserts-for-plastic
+"Cover wood panels (6 mm ply/MDF, shop-cut)",1,cover body,6.52,online quote (MDFWala / HyperFabs) + local,https://mdfwala.com/services/cut-to-size/
+Cover clear panels (3 mm polycarb/acrylic door + window),1,cover door/window,3.80,online quote (Acrylic Sheets India) + local,https://acrylicsheetsindia.com/products/acrylic-sheet-3mm-clear
+"Cover hardware (hinge pins, screws, latch magnet)",1,hinges & latch,0.80,probots.co.in + local,https://probots.co.in/10mm-x-2mm-neodymium-magnet-disc.html
+"18 AWG silicone wire, red 2 m (zbotic) + black 2 m (IndianRoboStore)",1,36V bus wiring,2.10,zbotic.in + indianrobostore.com,https://zbotic.in/product/18awg-extrasoft-silicone-wire-color-red/
+"22 AWG silicone wire, red + black (3 m each)",1,5V/signal/fan wiring,2.54,indianrobostore.com,https://www.indianrobostore.com/product/irs-22-awg-high-quality-ultra-flexible-silicone-wire-1-meter-black
+"3-core 1.5 sq mm copper flex cable",2,AC feed to psu/governor,1.24,electricbasket.in,https://electricbasket.in/shop/product/consumer/wires-consumer/havells-copper-cable-3-core-1-5mm-per-meter/
+"USB-A to USB-C cable, 1 m black",1,flash FluidNC over USB,0.34,electrobot.co.in,https://store.electrobot.co.in/product/USBCC
+"Copper clad board 10x15 cm double side FR4",1,touch plate + pcb test coupon,1.42,robu.in,https://robu.in/product/double-side-1015cm-thickness-15mm-fr4-glass-fiber-blank-copper-clad-printed-circuit-board-universal-prototype-pcb/
+"PG9 nylon cable gland",1,main box AC entry,0.21,probots.co.in,https://probots.co.in/polymide-cable-glands-pg-09.html
+"USB-A male to bare-wire pigtail cable",2,buck 5V to J12 + fan,0.56,partsbaba.com,https://partsbaba.com/products/usb-a-male-4-pin-bare-wire-1-4m-5v-2a-usb-4-pin-pigtail-open-end-replacement-cable-for-keyboards-mouse
+"X rail mounting strip (alu 500x20x3 + tapped holes)",1,x rail to beam,3.80,local / machine shop,
+"Carrier standoffs + M3 screws + jumper caps + ring lugs",1,board mounting + earth lugs,1.89,robu.in + local,https://robu.in/product/m310mm-male-to-female-nylon-hex-spacer-10pcs-copy
+"Add-on shipping (IndianRoboStore + PartsBaba)",1,shipping for add-on orders,1.97,indianrobostore.com + partsbaba.com,
+"Shipping buffer - new online sellers (thinkrobotics, moglix, accufix, indianhobbycenter, arjun, hubtronics, flyrobo, electricbasket)",1,shipping for new online orders,8.15,estimate,
+"3D printing - 36 STLs (~1.0-1.1 kg PETG; outsourced ~Rs 3,100 / $33.70, Rs 0 for me - access to printer)",1,printed parts,0.00,uncle's 3D printer,access to 3D printer
+Total without shipping,,,562.44,,
+Total including shipping,,,578.46,,

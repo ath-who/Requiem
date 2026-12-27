@@ -1,0 +1,100 @@
+name: cnc 300x200
+board: None
+meta: first-cut config, 3x TB6600 on carrier board
+
+stepping:
+  engine: RMT
+  idle_ms: 255            # 255 = keep motors locked
+  pulse_us: 5
+  dir_delay_us: 5
+  disable_delay_us: 0
+
+kinematics:
+  Cartesian:
+
+axes:
+  shared_stepper_disable_pin: gpio.26:high   # 74HCT245 -> TB6600 ENA+; high = disabled
+
+  x:
+    steps_per_mm: 400
+    max_rate_mm_per_min: 1000
+    acceleration_mm_per_sec2: 50
+    max_travel_mm: 300
+    soft_limits: false
+    homing:
+      cycle: 2
+      positive_direction: false    # home left
+      mpos_mm: 0
+      seek_mm_per_min: 800
+      feed_mm_per_min: 200
+      settle_ms: 250
+      seek_scaler: 1.1
+      feed_scaler: 1.1
+    motor0:
+      limit_all_pin: gpio.34:high  # NC pair in series to GND, open = high = hit
+      hard_limits: false
+      pulloff_mm: 2
+      standard_stepper:
+        step_pin: gpio.14
+        direction_pin: gpio.27     # add :low here if X runs backwards
+
+  y:
+    steps_per_mm: 400
+    max_rate_mm_per_min: 1000
+    acceleration_mm_per_sec2: 50
+    max_travel_mm: 200
+    soft_limits: false
+    homing:
+      cycle: 2
+      positive_direction: false    # home front
+      mpos_mm: 0
+      seek_mm_per_min: 800
+      feed_mm_per_min: 200
+      settle_ms: 250
+      seek_scaler: 1.1
+      feed_scaler: 1.1
+    motor0:
+      limit_all_pin: gpio.35:high
+      hard_limits: false
+      pulloff_mm: 2
+      standard_stepper:
+        step_pin: gpio.25
+        direction_pin: gpio.33     # add :low here if Y runs backwards
+
+  z:
+    steps_per_mm: 1600
+    max_rate_mm_per_min: 500
+    acceleration_mm_per_sec2: 25
+    max_travel_mm: 50
+    soft_limits: false
+    homing:
+      cycle: 1
+      positive_direction: true     # home up
+      mpos_mm: 50
+      seek_mm_per_min: 400
+      feed_mm_per_min: 100
+      settle_ms: 250
+      seek_scaler: 1.1
+      feed_scaler: 1.1
+    motor0:
+      limit_all_pin: gpio.36:high
+      hard_limits: false
+      pulloff_mm: 2
+      standard_stepper:
+        step_pin: gpio.32
+        direction_pin: gpio.23     # add :low here if Z runs backwards
+
+probe:
+  pin: gpio.39:low                 # plate shorts to GND, external 10k pull-up
+
+spi:
+  miso_pin: NO_PIN
+  mosi_pin: NO_PIN
+  sck_pin: NO_PIN
+
+sdcard:
+  cs_pin: NO_PIN
+  card_detect_pin: NO_PIN
+
+start:
+  must_home: false
